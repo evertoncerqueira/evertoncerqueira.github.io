@@ -1,30 +1,31 @@
-# Everton Lima (Everton Cerqueira)
 
-> Portfólio pessoal e profissional de Everton Cerqueira, conhecido publicamente como Everton Lima. Coordenador de Desenvolvimento na Cuponomia, com atuação em desenvolvimento front-end, Vue.js, TypeScript, liderança técnica e produto digital.
+# Everton Lima — Portfólio
 
-## Página principal
-- https://evertonlima.net/: trajetória, atuação atual, formação, artigos e interesses pessoais.
+> Portfólio profissional de Everton Lima (também conhecido como Everton Cerqueira), Coordenador de Desenvolvimento na Cuponomia, com experiência em desenvolvimento web, Front-end, liderança técnica e produtos digitais.
 
-## Perfis profissionais
-- LinkedIn: https://www.linkedin.com/in/evertoncerqueira/
-- GitHub: https://github.com/evertoncerqueira
+## Sobre
 
-## Perfis pessoais
-- Instagram: https://www.instagram.com/evertonlima/
-- YouTube: https://youtube.com/@Everssu
-- Skoob: https://www.skoob.com.br/share/user/Everssu
-- Untappd: https://untp.beer/D5rPy
-- Duolingo: https://www.duolingo.com/profile/EvertonCer8
+Everton é desenvolvedor de software e líder de tecnologia. Sua trajetória começou com projetos próprios na web e evoluiu para desenvolvimento de produtos digitais, arquitetura Front-end e liderança de equipes.
 
-## Temas profissionais
-- Desenvolvimento de software e front-end
-- Vue.js e TypeScript
-- Liderança técnica e desenvolvimento de equipes
-- Produto digital, qualidade de código e práticas de engenharia
+## Experiência profissional
 
-## Conteúdo
-O site reúne trajetória profissional, formação, artigos publicados no LinkedIn e registros pessoais de viagens, trilhas, corridas, treinos e produção de vídeos. Os conteúdos pessoais são apresentados separadamente da experiência profissional.
+- [LinkedIn](https://www.linkedin.com/in/evertoncerqueira/)
+- [GitHub](https://github.com/evertoncerqueira)
 
-## Atualização
-- Versão do site: v1.4
-- Última atualização editorial: 2026-12-08
+## Formação
+
+- Ciência da Computação — Anhembi Morumbi
+- MBA em Gestão de Negócios Digitais e Inteligência Artificial — USP/Esalq
+
+## Projetos e trajetória
+
+- BombaNet: primeiro projeto de desenvolvimento web.
+- iMessenger: projeto independente que alcançou popularidade e foi comercializado posteriormente.
+
+## Presença online
+
+- [Site oficial](https://evertonlima.net/)
+- [Instagram](https://www.instagram.com/evertonlima/)
+- [YouTube](https://www.youtube.com/@Everssu)
+- [Skoob](https://www.skoob.com.br/share/user/Everssu)
+- [Untappd](https://untp.beer/D5rPy)
