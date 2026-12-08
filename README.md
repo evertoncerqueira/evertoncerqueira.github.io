@@ -1,88 +1,100 @@
-# Portfólio Everton Lima — v1.6
+# Everton Lima — Portfólio
 
-Site estático em pt-BR, com `index.html` único, CSS e JavaScript inline e arquivos auxiliares/ativos locais.
+**Tecnologia sempre foi sobre pessoas.**
 
-## Estrutura
-- `index.html`: conteúdo, metadados, JSON-LD, CSS e JavaScript.
-- `assets/`: fotografias WebP, variantes responsivas AVIF/WebP, fontes locais e imagem Open Graph.
-- `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `site.webmanifest`: ícones e instalação.
-- `robots.txt`, `sitemap.xml`, `llms.txt`: descoberta e metadados para crawlers.
+Portfólio pessoal de **Everton Lima (Everton Cerqueira)**, Coordenador de Desenvolvimento na Cuponomia, com trajetória em desenvolvimento web, engenharia Front-end, produtos digitais e liderança técnica.
 
-## Changelog
+🌐 **[Acesse o portfólio: evertonlima.net](https://evertonlima.net/)**
 
-### v1.6
-- Inclusão da estimativa de cerca de 20 anos de experiência com web, conforme informação fornecida.
-- GitHub adicionado ao hero, contato, redes, JSON-LD e `llms.txt`.
-- Cargos de Eleva Leader, Desejo Atendido e Virtual Market preenchidos.
-- Removidos os placeholders de headcount, usuários da extensão, e-mail e métricas de cases; textos reescritos sem depender desses números.
-- Cases passam a apresentar contexto, contribuição e foco qualitativo, sem alegar resultados não comprovados.
+[LinkedIn](https://www.linkedin.com/in/evertoncerqueira/) · [GitHub](https://github.com/evertoncerqueira) · [Instagram](https://www.instagram.com/evertonlima/) · [YouTube](https://www.youtube.com/@Everssu)
 
-### v1.4
-- Reorganização do CSS em tokens, base, layout, componentes, utilitários e media queries.
-- Metadados Open Graph/Twitter e JSON-LD atualizados; sitemap com `lastmod`.
-- Retrato responsivo em AVIF/WebP, preload com `imagesrcset`, ícones e social card.
-- Meta strip com campos pendentes; cases da Cuponomia estruturados em problema, contribuição e resultado.
-- Seções e navegação alinhadas; redes incorporadas à seção pessoal.
-- Melhorias de acessibilidade, foco, menu, links externos, reduced motion e reveal progressivo.
-- Remoção dos ativos não utilizados `cave`, `old-home`, `rock`, `snorkel` e `trail`.
+---
 
-### v1.3
-- Atualização dos quatro links individuais dos artigos do LinkedIn e reforço visual dos cards.
+## Sobre o projeto
 
-## Dados pendentes
-Não há placeholders de dados pendentes nesta versão. Os cases usam descrições qualitativas para não sugerir métricas que não foram fornecidas.
+Este site reúne minha trajetória profissional, projetos que marcaram minha história, experiências com desenvolvimento de produtos digitais, formação e interesses pessoais.
 
-## Assets gerados nesta versão
-- `assets/portrait-400.webp`, `portrait-700.webp`, `portrait-1000.webp`
-- `assets/portrait-400.avif`, `portrait-700.avif`, `portrait-1000.avif`
-- `assets/og-image.png` (1200 × 630)
-- `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `site.webmanifest`
-- `assets/fonts/cantarell-variable.otf` (texto, variável) e `noto-serif-regular.ttf` (display)
+Mais do que apresentar um currículo, a proposta é contar como a curiosidade por criar coisas na internet se transformou em uma carreira dedicada à tecnologia, à construção de produtos e ao desenvolvimento de pessoas.
 
-## Imagens que precisam de revisão manual
-- `assets/coffee.webp`: contém artefatos da interface do Instagram (dots de carrossel); recortar ou substituir.
-- `assets/waterfall.webp`: contém artefato da interface do Instagram (ícone de avatar); recortar ou substituir.
-- As variantes de retrato devem ser regeneradas se `assets/portrait.webp` for substituído.
+O portfólio também é um projeto de desenvolvimento em si: um espaço para aplicar boas práticas de semântica, acessibilidade, responsividade, performance e experiência do usuário.
 
-## Auditoria automatizada local
-HTML parseado, JSON-LD parseado como JSON, sitemap validado como XML, JavaScript verificado com `node --check`, âncoras internas e referências de imagem verificadas. Lighthouse e Schema Markup Validator online não foram executados neste ambiente sem acesso externo/CLI.
+## Tecnologias e decisões técnicas
 
+O projeto utiliza tecnologias web nativas, sem depender de frameworks ou bibliotecas externas para renderizar a página.
 
-## Revisão v1.6
-- Corrigidos os caminhos relativos de fontes e imagens do hero para funcionar também na abertura local do `index.html`.
-- Reposicionada a área “Também estou por aqui” dentro do contêiner principal da seção.
-- Removido o caractere literal `\n` que aparecia antes da galeria.
-- Revisados posicionamento, contenção e overflow dos cards e efeitos de hover.
-- Mantidos paleta, tipografia, conteúdo e direção visual da v1.5.
+- **HTML5:** estrutura semântica e acessível.
+- **CSS3:** layout responsivo, identidade visual, animações e microinterações.
+- **JavaScript:** interações e comportamentos da interface.
+- **WebP e AVIF:** otimização de imagens.
+- **WOFF2:** fontes hospedadas localmente.
+- **GitHub Pages:** hospedagem e publicação contínua.
 
+### Qualidade e otimização
 
-## Revisão v1.7
-- Restauradas as animações de entrada durante o scroll no estilo da v1.3.
-- Elementos surgem com fade e deslocamento vertical sutil ao entrar na área visível.
-- Itens da linha do tempo recebem atraso progressivo para uma entrada em sequência.
-- Mantido IntersectionObserver como mecanismo principal, com fallback sem animação quando não há suporte ou o usuário prefere movimento reduzido.
+Algumas das preocupações técnicas do projeto:
 
+- Abordagem mobile-first e adaptação a diferentes resoluções.
+- Navegação por âncoras e estrutura semântica.
+- Textos alternativos para imagens.
+- Estados de foco e atenção à navegação por teclado.
+- Respeito à preferência por movimento reduzido (`prefers-reduced-motion`).
+- Carregamento otimizado de fontes e imagens.
+- Metadados para mecanismos de busca e compartilhamento social.
+- Dados estruturados em JSON-LD.
+- Arquivos `robots.txt`, `sitemap.xml` e `llms.txt`.
 
-## Revisão v1.8
-- Criado favicon autoral em monograma EL, usando a paleta verde-grafite, areia e terracota.
-- Atualizados favicon SVG, PNG 32×32 e ícone Apple Touch 180×180.
-- Adicionada uma faixa discreta de tecnologias com ícones vetoriais monocromáticos: HTML, CSS, JavaScript, Vue.js, Chrome, Git e TypeScript.
-- Incluído um marcador tipográfico USP ao lado da formação, sem estilizar ou alterar o logotipo institucional.
+## Auditoria de qualidade
 
+Na auditoria realizada com Google Lighthouse em dezembro de 2026, o projeto alcançou:
 
-## Revisão v1.9
-- Removido o `\n` literal que ainda aparecia antes da galeria.
-- Ampliado o contexto histórico e pessoal do iMasters InterCon.
-- Registradas as participações em 2008, 2009, 2010 e 2013 (InterCon Dev).
-- Incluídos outros eventos listados no perfil: FAAP (2009), Encontro de Design e Tecnologia Digital (2010), EcommerceVale (2011) e Encontro de Profissionais de Internet (2014).
-- Adicionado o logotipo oficial do iMasters, servido pelo domínio institucional.
-- Mantidos sem logotipo os demais centros de ensino quando não foi possível confirmar um arquivo institucional adequado.
+| Categoria | Mobile | Desktop |
+|---|---:|---:|
+| Desempenho | 100 | 100 |
+| Acessibilidade | 100 | 100 |
+| Práticas recomendadas | 100 | 100 |
+| SEO | 100 | 100 |
 
+*Resultados referentes à execução realizada na data indicada. As pontuações podem variar conforme o ambiente e as condições do teste.*
 
-## v2.0 — otimização técnica (08/12/2026)
+## Estrutura do projeto
 
-- Fontes locais convertidas para WOFF2, mantendo famílias, pesos e aparência.
-- Preload das duas fontes utilizadas na primeira dobra.
-- Recompressão das imagens históricas BombaNet e iMessenger sem alterar dimensões.
-- `llms.txt` foi intencionalmente omitido deste pacote para preservar a versão que já foi atualizada diretamente no GitHub.
-- Nenhuma alteração de layout, conteúdo, navegação ou estrutura de seções.
+```text
+.
+├── assets/
+│   ├── fonts/
+│   ├── imagens e fotografias
+│   └── ícones e recursos visuais
+├── index.html
+├── favicon.svg
+├── favicon-32.png
+├── apple-touch-icon.png
+├── site.webmanifest
+├── robots.txt
+├── sitemap.xml
+└── llms.txt
+```
+
+A página principal concentra a estrutura HTML, os estilos e os scripts. Os recursos visuais e as fontes são mantidos em arquivos locais.
+
+## Publicação
+
+O site é hospedado pelo **GitHub Pages**, com publicação automática a partir da branch `master`, na raiz do repositório.
+
+Domínio personalizado: [https://evertonlima.net](https://evertonlima.net)
+
+## Um pouco além do código
+
+Fora do trabalho, gosto de viajar, explorar trilhas, cachoeiras e montanhas, fotografar, gravar vídeos, conhecer cafeterias e viver aventuras com a Mokka.
+
+Esses interesses também fazem parte do que sou e aparecem em alguns espaços pessoais:
+
+- [Instagram](https://www.instagram.com/evertonlima/)
+- [YouTube](https://www.youtube.com/@Everssu)
+- [Skoob](https://www.skoob.com.br/share/user/Everssu)
+- [Untappd](https://untp.beer/D5rPy)
+
+---
+
+**Feito com curiosidade, código e intenção.**
+
+© Everton Lima
