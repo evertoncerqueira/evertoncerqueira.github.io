@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#171d18"/>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="none" stroke="#879d79" stroke-opacity=".7" stroke-width="1.4"/>
+  <path d="M12 49.5H52" stroke="#d19a78" stroke-width="1.4" stroke-linecap="round" opacity=".9"/>
+  <text x="32" y="42" text-anchor="middle" fill="#dfd2b6" font-family="Georgia, 'Times New Roman', serif" font-size="29" letter-spacing="-2">EL</text>
+  <circle cx="50" cy="14" r="2.2" fill="#d19a78"/>
+</svg>

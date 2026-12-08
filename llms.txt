@@ -1,0 +1,30 @@
+# Everton Lima (Everton Cerqueira)
+
+> Portfólio pessoal e profissional de Everton Cerqueira, conhecido publicamente como Everton Lima. Coordenador de Desenvolvimento na Cuponomia, com atuação em desenvolvimento front-end, Vue.js, TypeScript, liderança técnica e produto digital.
+
+## Página principal
+- https://evertonlima.net/: trajetória, atuação atual, formação, artigos e interesses pessoais.
+
+## Perfis profissionais
+- LinkedIn: https://www.linkedin.com/in/evertoncerqueira/
+- GitHub: https://github.com/evertoncerqueira
+
+## Perfis pessoais
+- Instagram: https://www.instagram.com/evertonlima/
+- YouTube: https://youtube.com/@Everssu
+- Skoob: https://www.skoob.com.br/share/user/Everssu
+- Untappd: https://untp.beer/D5rPy
+- Duolingo: https://www.duolingo.com/profile/EvertonCer8
+
+## Temas profissionais
+- Desenvolvimento de software e front-end
+- Vue.js e TypeScript
+- Liderança técnica e desenvolvimento de equipes
+- Produto digital, qualidade de código e práticas de engenharia
+
+## Conteúdo
+O site reúne trajetória profissional, formação, artigos publicados no LinkedIn e registros pessoais de viagens, trilhas, corridas, treinos e produção de vídeos. Os conteúdos pessoais são apresentados separadamente da experiência profissional.
+
+## Atualização
+- Versão do site: v1.4
+- Última atualização editorial: 2026-12-08
