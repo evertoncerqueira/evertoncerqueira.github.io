@@ -305,6 +305,30 @@ footer{display:flex;justify-content:space-between;gap:1rem;padding:1.5rem 0 2rem
 .event-list span:not(.event-list-label){display:inline-flex;align-items:center;gap:.45rem;padding:.42rem .65rem;border:1px solid var(--border);border-radius:7px;color:var(--text-muted);font-size:.78rem;line-height:1.45}
 .event-list b{color:var(--accent);font-size:.72rem}
 .intercon-source{font-size:.86rem!important}
+.side-projects-head{display:grid;grid-template-columns:.6fr 1.4fr;gap:2.5rem;margin-bottom:1.75rem}
+.side-projects-head h2{font-size:clamp(1.8rem,3.4vw,2.55rem);max-width:22ch}
+.side-project-card{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);overflow:hidden;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}
+.side-project-visual{display:block;min-height:100%;overflow:hidden;background:var(--surface-raised)}
+.side-project-visual img{width:100%;height:100%;min-height:16rem;aspect-ratio:4/3;object-fit:cover;object-position:center;transition:transform .45s ease}
+.side-project-visual:hover img{transform:scale(1.025)}
+.side-project-copy{align-self:center;padding:clamp(1.25rem,3vw,2rem)}
+.side-project-copy h3{font-size:clamp(1.55rem,2.7vw,2rem);margin:.55rem 0}
+.side-project-copy p{margin:0;color:var(--text-muted);font-size:.94rem;line-height:1.75}
+.side-project-facts{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-top:1rem;color:var(--accent);font-size:.8rem}
+.side-project-facts span:before{content:"•";margin-right:.45rem;color:var(--clay)}
+.side-project-tech{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.9rem}
+.side-project-tech .chip{padding:.3rem .65rem;font-size:.75rem}
+.side-project-links{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;margin-top:1.25rem}
+.side-project-links .button{min-height:2.65rem;padding:.6rem .9rem;font-size:.84rem}
+@media(max-width:760px){
+ .side-projects-head{grid-template-columns:1fr;gap:.75rem}
+ .side-project-card{grid-template-columns:1fr}
+ .side-project-visual{aspect-ratio:16/9;min-height:0}
+ .side-project-visual img{min-height:0;aspect-ratio:16/9}
+}
+@media(max-width:520px){
+ .side-project-links{align-items:flex-start;flex-direction:column;gap:.8rem}
+}
 @media(max-width:520px){.intercon-brandline{gap:.75rem}.intercon-logo{width:78px}}
 
 </style>
@@ -316,7 +340,7 @@ footer{display:flex;justify-content:space-between;gap:1rem;padding:1.5rem 0 2rem
 <a class="brand" href="#inicio">Everton Lima</a>
 <button aria-controls="menu-principal" aria-expanded="false" class="menu-toggle" type="button">Menu <span aria-hidden="true">＋</span></button>
 <nav aria-label="Navegação principal" class="navlinks" id="menu-principal">
-<a href="#trajetoria">Trajetória</a><a href="#cuponomia">Hoje</a><a href="#aprendizado">Aprendizado</a><a href="#ideias">Ideias</a><a href="#fora">Além do trabalho</a><a href="#contato">Contato</a>
+<a href="#trajetoria">Trajetória</a><a href="#cuponomia">Hoje</a><a href="#aprendizado">Aprendizado</a><a href="#ideias">Ideias</a><a href="#fora">Além do trabalho</a><a href="#experimentos">Experimentos</a><a href="#contato">Contato</a>
 </nav>
 <span class="availability">Aberto a boas conversas</span>
 </div>
@@ -582,9 +606,35 @@ footer{display:flex;justify-content:space-between;gap:1rem;padding:1.5rem 0 2rem
 </div>
 </div>
 </section>
+<section aria-labelledby="experimentos-title" id="experimentos">
+<div class="wrap">
+<div class="side-projects-head reveal">
+<div class="section-no">06 / Experimentos &amp; projetos pessoais</div>
+<div><h2 id="experimentos-title">Porque nem toda ideia precisa ser séria.</h2><p class="section-intro">Fora do contexto profissional, também gosto de experimentar, aprender e colocar ideias no ar — às vezes, só pela diversão.</p></div>
+</div>
+<article class="side-project-card reveal">
+<a aria-label="Abrir Tiozão de Mochila" class="side-project-visual" href="https://tiozao.evertonlima.net" rel="noopener noreferrer" target="_blank">
+<img alt="Tiozão de Mochila em uma trilha, ilustração em pixel art que representa o aplicativo" decoding="async" loading="lazy" src="https://tiozao.evertonlima.net/images/tiozao-trilha.webp"/>
+</a>
+<div class="side-project-copy">
+<div class="tag">Projeto pessoal · For fun</div>
+<h3>Tiozão de Mochila</h3>
+<p>Um pequeno experimento que mistura programação, trilhas e humor duvidoso. Um PWA com piadas brasileiras, trocadilhos e aquelas pérolas que fazem todo mundo rir (ou pedir silêncio). Feito por diversão, curiosidade e pela satisfação de colocar uma ideia no ar.</p>
+<div class="side-project-facts"><span>Mais de 240 piadas</span><span>PWA instalável</span></div>
+<div class="side-project-tech" aria-label="Tecnologias utilizadas">
+<span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">PWA</span>
+</div>
+<div class="side-project-links">
+<a class="button" href="https://tiozao.evertonlima.net" rel="noopener noreferrer" target="_blank">Acessar aplicativo <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+<a class="textlink" href="https://github.com/evertoncerqueira/tiozao-de-mochila-public" rel="noopener noreferrer" target="_blank">Repositório público <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+</div>
+</div>
+</article>
+</div>
+</section>
 <section aria-labelledby="contact-title" id="contato">
 <div class="wrap contact">
-<div><div class="section-no">06 / Contato</div><h2 id="contact-title">Boas conversas também fazem parte de construir coisas melhores.</h2><p class="section-intro">Você pode me encontrar para trocar ideias sobre tecnologia, produto, engenharia e liderança.</p></div>
+<div><div class="section-no">07 / Contato</div><h2 id="contact-title">Boas conversas também fazem parte de construir coisas melhores.</h2><p class="section-intro">Você pode me encontrar para trocar ideias sobre tecnologia, produto, engenharia e liderança.</p></div>
 <div class="contact-links">
 <a class="button" href="https://www.linkedin.com/in/evertoncerqueira/" rel="noopener noreferrer" target="_blank">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
 <a class="textlink" href="https://github.com/evertoncerqueira">GitHub</a>
