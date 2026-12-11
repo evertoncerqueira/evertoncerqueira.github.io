@@ -307,6 +307,15 @@ footer{display:flex;justify-content:space-between;gap:1rem;padding:1.5rem 0 2rem
 .intercon-source{font-size:.86rem!important}
 .side-projects-head{display:grid;grid-template-columns:.6fr 1.4fr;gap:2.5rem;margin-bottom:1.75rem}
 .side-projects-head h2{font-size:clamp(1.8rem,3.4vw,2.55rem);max-width:22ch}
+.side-project-visual--ta-pago{position:relative;isolation:isolate;display:flex;min-height:18rem;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:clamp(1.25rem,3vw,2rem);background:#d8ff3e;color:#191919;overflow:hidden}
+.side-project-visual--ta-pago:before{content:"";position:absolute;z-index:-1;inset:0;background-image:radial-gradient(#191919 0.7px,transparent .7px);background-size:13px 13px;opacity:.13}
+.side-project-visual--ta-pago:after{content:"";position:absolute;z-index:-1;width:13rem;height:13rem;right:-4rem;bottom:-6rem;border:1.5rem solid #ff5a36;border-radius:50%;opacity:.9}
+.ta-pago-mark{font-family:var(--sans);font-size:clamp(1.4rem,3vw,2rem);font-weight:900;line-height:.88;letter-spacing:-.07em}
+.ta-pago-mark span{color:#ff5a36}
+.ta-pago-caption{align-self:flex-end;padding:.45rem .65rem;background:#ff5a36;color:#fff;font-size:.62rem;font-weight:800;letter-spacing:.12em;transform:rotate(3deg)}
+.ta-pago-sample{font-family:var(--sans);font-size:clamp(2rem,4.5vw,3.4rem);font-weight:900;line-height:.9;letter-spacing:-.075em}
+.ta-pago-sample em{color:#ff5a36;font-style:normal}
+.ta-pago-url{font-size:.68rem;font-weight:800;letter-spacing:.04em;opacity:.72}
 .side-project-card{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);overflow:hidden;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}
 .side-project-card + .side-project-card{margin-top:1rem}
 .side-project-visual{display:block;min-height:100%;overflow:hidden;background:var(--surface-raised)}
@@ -660,6 +669,26 @@ footer{display:flex;justify-content:space-between;gap:1rem;padding:1.5rem 0 2rem
 </div>
 <div class="side-project-links">
 <a class="button" href="https://recomenda.evertonlima.net/" rel="noopener noreferrer" target="_blank">Conhecer recomendações <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+</div>
+</div>
+</article>
+<article class="side-project-card reveal">
+<a aria-label="Abrir Tá Pago o Quê?" class="side-project-visual side-project-visual--ta-pago" href="https://ta-pago-o-que.evertonlima.net/" rel="noopener noreferrer" target="_blank">
+<span class="ta-pago-mark">TÁ PAGO<br/>O QUÊ<span>?</span></span>
+<span class="ta-pago-caption">ATESTADO DE SOBREVIVÊNCIA</span>
+<span class="ta-pago-sample">TREINOU?<br/><em>ENTÃO TOMA.</em></span>
+<span class="ta-pago-url">ta-pago-o-que.evertonlima.net</span>
+</a>
+<div class="side-project-copy">
+<div class="tag">Projeto pessoal · Humor e experimentação</div>
+<h3>Tá Pago o Quê?</h3>
+<p>Um gerador de frases bem-humoradas para aquele momento em que o treino acaba e falta criatividade para escrever a legenda. Um catálogo de pérolas do pós-treino, com opção de copiar a frase ou compartilhar uma arte pronta para os stories e grupos de treino.</p>
+<div class="side-project-facts"><span>64 frases no catálogo</span><span>Imagem PNG compartilhável</span></div>
+<div class="side-project-tech" aria-label="Tecnologias utilizadas">
+<span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">PWA</span>
+</div>
+<div class="side-project-links">
+<a class="button" href="https://ta-pago-o-que.evertonlima.net/" rel="noopener noreferrer" target="_blank">Experimentar o gerador <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
 </div>
 </div>
 </article>
