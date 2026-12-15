@@ -197,8 +197,7 @@ h3{font-size:clamp(1.35rem,2.2vw,1.7rem);line-height:1.18;margin:.65rem 0}
 .gallery figure{position:relative;overflow:hidden;margin:0;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}
 .gallery figure:first-child{grid-row:span 2}
 .gallery figure:last-child{grid-column:3}
-.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
-.gallery figcaption{position:absolute;inset:auto 0 0;padding:2rem .9rem .8rem;color:var(--caption-text);font-size:.8rem;background:linear-gradient(transparent,var(--shadow-deep))}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .55s}.gallery figcaption{position:absolute;inset:auto 0 0;padding:2rem .9rem .8rem;color:var(--caption-text);font-size:.8rem;background:linear-gradient(transparent,var(--shadow-deep))}
 .personal-highlights{margin-top:3rem}
 .personal-heading{display:flex;align-items:baseline;justify-content:space-between;gap:1.5rem;margin-bottom:1rem}
 .personal-heading .section-intro{margin:0}
@@ -215,7 +214,16 @@ h3{font-size:clamp(1.35rem,2.2vw,1.7rem);line-height:1.18;margin:.65rem 0}
 .social-card>span:not(.social-type):not(.social-action){overflow-wrap:anywhere;color:var(--text-muted);font-size:.9rem;line-height:1.6}
 .other-links{display:flex;align-items:center;flex-wrap:wrap;gap:1.2rem;padding:1.5rem 0;border-bottom:1px solid var(--border)}
 .other-links a{color:var(--text-muted);font-size:.875rem}
-.partner-note{margin-top:1.25rem;color:var(--text-soft);font-size:.875rem}
+.partnerships{margin-top:2rem;padding-top:1.75rem;border-top:1px solid var(--border)}
+.partnerships .personal-heading{margin-bottom:1rem}
+.partnership-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.partnership-item{display:flex;flex-direction:column;align-items:flex-start;gap:.55rem;padding:1.2rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}
+.partnership-category{color:var(--clay);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+.partnership-item h3{margin:.35rem 0;font-size:1.4rem}
+.partnership-item .textlink{margin-top:.25rem}
+.partnership-code{margin:.25rem 0 0;color:var(--text-soft);font-size:.8rem}
+.partnership-code strong{color:var(--text-muted);font-weight:700;letter-spacing:.06em}
+@media(max-width:760px){.partnership-list{grid-template-columns:1fr}}
 .contact{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem}
 .contact h2{max-width:18ch}
 .contact-links{display:flex;flex-wrap:wrap;gap:1rem}
@@ -397,8 +405,7 @@ footer{display:flex;justify-content:space-between;gap:1rem;padding:1.5rem 0 2rem
 </div>
 </div>
 </section>
-<section id="cuponomia">
-<div class="wrap">
+<section id="cuponomia"><div class="wrap">
 <div class="section-head reveal">
 <div class="section-no">02 / Atualmente</div>
 <div><h2>Da engenharia de front-end à liderança de desenvolvimento.</h2><p class="section-intro">Na Cuponomia, o crescimento da minha atuação acompanhou a evolução do produto e da engenharia.</p></div>
@@ -597,13 +604,26 @@ footer{display:flex;justify-content:space-between;gap:1rem;padding:1.5rem 0 2rem
 <span>Projetos, experimentos e código aberto.</span><span class="social-action">Visitar perfil <span aria-hidden="true">↗</span></span>
 </a>
 </div>
-<div class="other-links">
-<span class="tag">Outros interesses</span>
+<div class="other-links"><span class="tag">Outros interesses</span>
 <a href="https://www.skoob.com.br/share/user/Everssu" rel="noopener noreferrer" target="_blank">Skoob · leituras <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
 <a href="https://untp.beer/D5rPy" rel="noopener noreferrer" target="_blank">Untappd · cervejas <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
 <a href="https://www.duolingo.com/profile/EvertonCer8" rel="noopener noreferrer" target="_blank">Duolingo · idiomas <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
 </div>
-<p class="partner-note">Parceria de criador: <a class="textlink" href="https://www.instagram.com/reel/Dez7SzkNwb0/" rel="noopener noreferrer" target="_blank">Heavy Suppz <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a></p>
+<div class="partnerships">
+<div class="personal-heading"><div class="tag">Parcerias</div><p class="section-intro">Marcas que fazem parte da minha rotina.</p></div>
+<div class="partnership-list">
+<article class="partnership-item">
+<div><span class="partnership-category">Suplementação esportiva</span><h3>Heavy Suppz</h3></div>
+<a class="textlink" href="https://www.instagram.com/reel/Dez7SzkNwb0/" rel="noopener noreferrer" target="_blank">Conhecer a parceria <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+<p class="partnership-code">Cupom <strong>EVERTONLIMA</strong></p>
+</article>
+<article class="partnership-item">
+<div><span class="partnership-category">Roupas de treino</span><h3>Alpha Co</h3></div>
+<a class="textlink" href="https://usealphaco.com.br/discount/EVERTONLIMA?utm_source=afiliados&amp;utm_medium=inbazz&amp;utm_campaign=EVERTONLIMA" rel="noopener noreferrer" target="_blank">Conhecer a marca <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+<p class="partnership-code">Cupom <strong>EVERTONLIMA</strong></p>
+</article>
+</div>
+</div>
 </div>
 </div>
 </section>
